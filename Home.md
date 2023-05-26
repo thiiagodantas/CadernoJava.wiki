@@ -8,7 +8,7 @@ Atividade 1
 
 Atividade 2
 
-``class Main {
+class Main {
   public static void main(String[] args) {
     System.out.println("Olá Mundo!");
     int num = 5;
@@ -57,4 +57,4 @@ println (myLetter)
 println (myBoolean)
 println (myText)
 
-} ``
+} 
