@@ -37,7 +37,7 @@ Atividade 2
 
 Atividade 3
 
-``fun main() {
+`` fun main() {
   println("Olá mundo")
   var nome: String = "Thi"
   val nascimento: Int = 2005
@@ -57,4 +57,4 @@ println (myLetter)
 println (myBoolean)
 println (myText)
 
-}``
+} ``
