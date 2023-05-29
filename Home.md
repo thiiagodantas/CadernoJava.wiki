@@ -19,3 +19,7 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/Main.java
 https://github.com/thiiagodantas/CadernoJava/blob/main/Main.kt
 
 # 4 - Operadores matemáticos Kotlin
+
+https://github.com/thiiagodantas/CadernoJava/blob/main/opmatematicos.kt
+
+# 5 - Condição if else kotlin
