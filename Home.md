@@ -10,8 +10,11 @@ Atividade 1
 
 
 
-# 2- Variaveis java
+# 2 - Variaveis java
 
+https://github.com/thiiagodantas/CadernoJava/blob/main/Main.java
+
+# 3 - Ola Mundo Kotlin e variaveis
 
 
 Atividade 2
