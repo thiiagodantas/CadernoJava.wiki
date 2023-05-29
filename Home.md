@@ -61,7 +61,7 @@ println (myText)
 
 Atividade 4
 
-``fun main() {
+  fun main() {
   println("Qual sua idade?")
   var idade = readLine()!!
   println("Sua idade é: "+idade)
@@ -76,4 +76,4 @@ Atividade 4
     println("Você é menor de idade")
   }
 
-}``
+}
