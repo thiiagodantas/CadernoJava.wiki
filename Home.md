@@ -6,6 +6,14 @@ Atividade 1
     }
 }``
 
+
+
+
+
+# 2- Variaveis java
+
+
+
 Atividade 2
 
 class Main {
