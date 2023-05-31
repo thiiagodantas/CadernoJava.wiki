@@ -28,7 +28,7 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/condicao.kt
 
 6 - Classes em kotlin
 
-
+https://github.com/thiiagodantas/CadernoJava/blob/main/classek
 
 7 - Classes em java
 
