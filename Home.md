@@ -25,3 +25,10 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/opmatematicos.kt
 # 5 - Condição if else kotlin
 
 https://github.com/thiiagodantas/CadernoJava/blob/main/condicao.kt
+
+6 - Classes em kotlin
+
+
+
+7 - Classes em java
+
