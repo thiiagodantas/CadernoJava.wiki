@@ -26,9 +26,11 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/opmatematicos.kt
 
 https://github.com/thiiagodantas/CadernoJava/blob/main/condicao.kt
 
-6 - Classes em kotlin
+# 6 - Classes em kotlin
 
 https://github.com/thiiagodantas/CadernoJava/blob/main/classek
 
-7 - Classes em java
+# 7 - Classes em java
+
+https://github.com/thiiagodantas/CadernoJava/blob/main/classej
 
