@@ -35,3 +35,5 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/classek
 https://github.com/thiiagodantas/CadernoJava/blob/main/classej
 
 # 8 - Metodos Java
+
+https://github.com/thiiagodantas/CadernoJava/blob/main/metodosj.java
