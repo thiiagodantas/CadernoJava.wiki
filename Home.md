@@ -41,3 +41,7 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/metodosj.java
 # 9 - Variaveis booleana kotlin
 
 https://github.com/thiiagodantas/CadernoJava/blob/main/variaveisbooleana.kt
+
+# 10 - Funções Kotlin 
+
+https://github.com/thiiagodantas/CadernoJava/blob/main/funcoeskotlin.kt
