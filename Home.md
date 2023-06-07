@@ -45,3 +45,7 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/variaveisbooleana.kt
 # 10 - Funções Kotlin 
 
 https://github.com/thiiagodantas/CadernoJava/blob/main/funcoeskotlin.kt
+
+# 11 - Funções Kotlin (passando parâmetros e retornando)
+
+https://github.com/thiiagodantas/CadernoJava/blob/main/funcoes3.kt
