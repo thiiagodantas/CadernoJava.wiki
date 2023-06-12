@@ -49,3 +49,7 @@ https://github.com/thiiagodantas/CadernoJava/blob/main/funcoeskotlin.kt
 # 11 - Funções Kotlin (passando parâmetros e retornando)
 
 https://github.com/thiiagodantas/CadernoJava/blob/main/funcoes3.kt
+
+# 12 - Classes Kotlin 2
+
+https://github.com/thiiagodantas/CadernoJava/blob/main/classesK2
